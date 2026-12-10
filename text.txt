@@ -1,4 +1,0 @@
-JWT_SECRET=CHANGE_THIS_TO_A_LONG_RANDOM_SECRET_KEY_9f7K2mP8xQ4vN6sL
-is suitable for our development setup, 
-but before production deployment we will generate a proper cryptographically random secret.
-
